@@ -1,17 +1,17 @@
-# Hi, I'm Mateo <img src="https://api.iconify.design/lucide/hand.svg?color=%2358a6ff" width="30" align="top" />
+# Hi, I'm Mateo <img src="https://api.iconify.design/lucide/hand.svg?color=%2358a6ff" width="30" align="absmiddle" />
 
 **Telematics Engineering student** at Universidad de Montevideo (6th of 10 semesters) · Networks, AI, Data & Software Development
 
-<img src="https://api.iconify.design/lucide/briefcase.svg?color=%2358a6ff" width="16" align="texttop" /> **Open to internships** in software development, AI, networking and IT
-<img src="https://api.iconify.design/lucide/map-pin.svg?color=%2358a6ff" width="16" align="texttop" /> Uruguay · Italian citizen (EU work rights)
-<img src="https://api.iconify.design/lucide/languages.svg?color=%2358a6ff" width="16" align="texttop" /> Spanish (native) · English (C2) · Portuguese (C2)
+<img src="https://api.iconify.design/lucide/briefcase.svg?color=%2358a6ff" width="16" align="absmiddle" /> **Open to internships** in software development, AI, networking and IT
+<img src="https://api.iconify.design/lucide/map-pin.svg?color=%2358a6ff" width="16" align="absmiddle" /> Uruguay · Italian citizen (EU work rights)
+<img src="https://api.iconify.design/lucide/languages.svg?color=%2358a6ff" width="16" align="absmiddle" /> Spanish (native) · English (C2) · Portuguese (C2)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mateo_F._Nunez-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateo-f-nunez)
 [![Email](https://img.shields.io/badge/Email-mateonunez1820%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:mateonunez1820@gmail.com)
 
 ---
 
-## <img src="https://api.iconify.design/lucide/zap.svg?color=%2358a6ff" width="22" align="top" /> At a Glance
+## <img src="https://api.iconify.design/lucide/zap.svg?color=%2358a6ff" width="22" align="absmiddle" /> At a Glance
 
 - **Main language:** Python · also Java and JavaScript
 - **Built:** a microservices streaming platform (team), a browser extension with CI and a cloud database, and data structures from scratch in Java
@@ -21,9 +21,9 @@
 
 ---
 
-## <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%2358a6ff" width="22" align="top" /> Featured Projects
+## <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%2358a6ff" width="22" align="absmiddle" /> Featured Projects
 
-### <img src="https://api.iconify.design/lucide/music.svg?color=%2358a6ff" width="20" align="top" /> TeroMusic · Music Streaming Platform (Team of 4, 2026)
+### <img src="https://api.iconify.design/lucide/music.svg?color=%2358a6ff" width="20" align="absmiddle" /> TeroMusic · Music Streaming Platform (Team of 4, 2026)
 A music streaming web app built as **independent microservices**: users upload songs, a worker pool converts them to MP3 and generates waveforms, and listeners stream audio or join **live rooms** with synchronized playback.
 
 - **Architecture:** 9 services behind an API gateway (JWT auth, rate limiting), communicating through **RabbitMQ events** (CloudEvents + JSON Schema contracts)
@@ -32,9 +32,9 @@ A music streaming web app built as **independent microservices**: users upload s
 
 *Tech:* Python · Node.js · React · WebSockets · PostgreSQL · Redis · MinIO (S3) · RabbitMQ · FFmpeg · Docker Compose
 
-<img src="https://api.iconify.design/lucide/link.svg?color=%2358a6ff" width="14" align="texttop" /> [Repository](https://github.com/Teo1840/TeroMusic)
+<img src="https://api.iconify.design/lucide/link.svg?color=%2358a6ff" width="14" align="absmiddle" /> [Repository](https://github.com/Teo1840/TeroMusic)
 
-### <img src="https://api.iconify.design/lucide/network.svg?color=%2358a6ff" width="20" align="top" /> FamousRelatives · Browser Extension
+### <img src="https://api.iconify.design/lucide/network.svg?color=%2358a6ff" width="20" align="absmiddle" /> FamousRelatives · Browser Extension
 Uses your FamilySearch family tree to find how you're related to a curated list of famous people (mostly Uruguayan and regional figures), and shows each relationship path as a card and a graph.
 
 - Integrated an **external API** with rate limits, retries and caching
@@ -43,9 +43,9 @@ Uses your FamilySearch family tree to find how you're related to a curated list 
 
 *Tech:* JavaScript (Manifest V3) · IndexedDB · Supabase (Postgres + RLS) · vis-network · Python · GitHub Actions
 
-<img src="https://api.iconify.design/lucide/link.svg?color=%2358a6ff" width="14" align="texttop" /> [Repository](https://github.com/Teo1840/famousrelatives)
+<img src="https://api.iconify.design/lucide/link.svg?color=%2358a6ff" width="14" align="absmiddle" /> [Repository](https://github.com/Teo1840/famousrelatives)
 
-### <img src="https://api.iconify.design/lucide/clapperboard.svg?color=%2358a6ff" width="20" align="top" /> UMovie · Movie Data Query System (Course Project, 2025)
+### <img src="https://api.iconify.design/lucide/clapperboard.svg?color=%2358a6ff" width="20" align="absmiddle" /> UMovie · Movie Data Query System (Course Project, 2025)
 Loads movie metadata, credits and **~1M user ratings** from CSV files and answers 6 queries (top-rated movies by language, highest-grossing collections, best-rated directors…).
 
 - Implemented data structures **from scratch, without `java.util`**: linked list, hash tables (chaining, rehashing, linear/quadratic probing), BST, binary heap
@@ -53,18 +53,18 @@ Loads movie metadata, credits and **~1M user ratings** from CSV files and answer
 
 *Tech:* Java · Gradle · OpenCSV · Gson
 
-<img src="https://api.iconify.design/lucide/link.svg?color=%2358a6ff" width="14" align="texttop" /> [Repository](https://github.com/Teo1840/Obligatorio2025GM)
+<img src="https://api.iconify.design/lucide/link.svg?color=%2358a6ff" width="14" align="absmiddle" /> [Repository](https://github.com/Teo1840/Obligatorio2025GM)
 
-### <img src="https://api.iconify.design/lucide/dog.svg?color=%2358a6ff" width="20" align="top" /> Dogbnb · Pet Hosting Platform (Team Project)
+### <img src="https://api.iconify.design/lucide/dog.svg?color=%2358a6ff" width="20" align="absmiddle" /> Dogbnb · Pet Hosting Platform (Team Project)
 Web platform for pet hosting following MVC architecture: user input handling, validations and business logic in a shared repository.
 
 *Tech:* Java · SQL · JSP/Servlets
 
-<img src="https://api.iconify.design/lucide/link.svg?color=%2358a6ff" width="14" align="texttop" /> [Repository](https://github.com/AlexFein123/Proyecto-TIC-Dogbnb)
+<img src="https://api.iconify.design/lucide/link.svg?color=%2358a6ff" width="14" align="absmiddle" /> [Repository](https://github.com/AlexFein123/Proyecto-TIC-Dogbnb)
 
 ---
 
-## <img src="https://api.iconify.design/lucide/wrench.svg?color=%2358a6ff" width="22" align="top" /> Skills
+## <img src="https://api.iconify.design/lucide/wrench.svg?color=%2358a6ff" width="22" align="absmiddle" /> Skills
 
 **Languages & Frameworks**
 
@@ -100,7 +100,7 @@ Web platform for pet hosting following MVC architecture: user input handling, va
 
 ---
 
-## <img src="https://api.iconify.design/lucide/book-open.svg?color=%2358a6ff" width="22" align="top" /> Education & Learning
+## <img src="https://api.iconify.design/lucide/book-open.svg?color=%2358a6ff" width="22" align="absmiddle" /> Education & Learning
 
 **Telematics Engineering** (Computer Networks & Telecommunications) · Universidad de Montevideo · 6th of 10 semesters
 
